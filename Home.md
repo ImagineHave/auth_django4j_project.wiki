@@ -20,4 +20,4 @@ upgrade django:
 
 `sudo pip install --U django`
 
-
+remove mentions of 2.7 from the python path to stop the Django runner from being confused
