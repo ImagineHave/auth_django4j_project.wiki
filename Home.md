@@ -22,6 +22,6 @@ upgrade django:
 
 remove mentions of 2.7 from the python path to stop the Django runner from being confused
 
-# application not running reasons:
+## application not running reasons:
 
 https://community.c9.io/t/common-causes-of-no-application-seems-to-be-running-here/7205
