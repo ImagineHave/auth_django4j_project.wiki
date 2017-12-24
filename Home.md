@@ -12,7 +12,7 @@ switch python version:
 
 `sudo ln -s /usr/bin/python3 /usr/bin/python`
 
-`python --version`
+`python -version`
 
 upgrade django:
 
